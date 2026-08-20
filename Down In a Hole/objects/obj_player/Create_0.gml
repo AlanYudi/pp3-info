@@ -1,7 +1,3 @@
-/*vel = 3;
-hp = 10;
+vel = 3;
+hp = 3;
 
-function move(){
-	var _direcao 
-	
-}

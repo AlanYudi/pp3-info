@@ -1,1 +1,2 @@
-x -= 2;
+x -= vel;
+image_xscale = 1;
